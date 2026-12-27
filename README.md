@@ -9,8 +9,8 @@ My config backup of a lightweight wayland-native debian-based linux desktop with
 
 ## How-To
 1. Prepare a freshly installed, non-desktop debian.
-2. install curl or wget `sudo apt install curl wget`
-3. Run the package install script `https://raw.githubusercontent.com/alfathmuqoddas/debian-labwc-lean/main/install-some-packages.sh`
+2. install curl or wget first `sudo apt install curl wget`
+3. Run the package install script `curl -fsSL https://raw.githubusercontent.com/alfathmuqoddas/debian-labwc-lean/main/install-some-packages.sh | sh`
 4. Clone the repo
 5. Copy the repo content to home directory.
 
