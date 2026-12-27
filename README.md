@@ -1,0 +1,23 @@
+# Debian Labwc Lean
+
+My config backup of a lightweight wayland-native debian-based linux desktop with labwc wayland compositor and and some pre-select apps, mainly for low-spec pc or laptop.
+
+## Features
+1. Wayland-native.
+2. Fast, compact, simple, lightweight.
+
+
+## How-To
+1. Prepare a freshly installed, non-desktop debian.
+2. install curl or wget `sudo apt install curl wget`
+3. Run the package install script `https://raw.githubusercontent.com/alfathmuqoddas/debian-labwc-lean/main/install-some-packages.sh`
+4. Clone the repo
+5. Copy the repo content to home directory.
+
+## Notes
+1. Tested on Dell Inspiron N4050 with Intel Pentium B960 and 2GB DDR3
+
+## Screenshots
+1. ![1](./screenshot1.png)
+2. ![2](./screenshot2.png)
+3. ![3](./screenshot3.png)

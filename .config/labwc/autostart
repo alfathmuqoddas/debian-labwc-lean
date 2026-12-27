@@ -1,0 +1,10 @@
+#!/bin/sh
+
+systemctl -q --no-block --user start labwc-session.target
+
+waybar >/dev/null 2>&1 &
+mako >/dev/null 2>&1 &
+swaybg -i ~/Pictures/wallpaper/nasa-GkpYlUpUOIY-unsplash.jpg -m fill >/dev/null 2>&1 &
+lxpolkit >/dev/null 2>&1 &
+
+swayidle -w timeout 900 'swaylock -f -c 1e1e2e' timeout 1800 'wlopm --off \*' resume 'wlopm --on \*' before-sleep 'swaylock -f -c 1e1e2e >/dev/null 2>&1 &
